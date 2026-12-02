@@ -2,7 +2,7 @@
 
 Clocks, watch faces, and widgets for your wrist, home screen, and television.
 
-[![Explore the collection](https://img.shields.io/badge/Explore_the_collection-Visit-2563eb?style=flat-square)](https://ambient-time.com) [![Public repositories](https://img.shields.io/badge/GitHub-Public_repositories-181717?style=flat-square&logo=github)](https://github.com/ambient-time?tab=repositories)
+[Explore the collection](https://ambient-time.com) · [Public repositories](https://github.com/ambient-time?tab=repositories)
 
 ## Start here
 
@@ -32,4 +32,4 @@ Browse the [live collection](https://ambient-time.com), then send questions or i
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+Licensed under the [MIT License](../LICENSE).
