@@ -32,4 +32,4 @@ Browse the [live collection](https://ambient-time.com), then send questions or i
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-Licensed under the [MIT License](../LICENSE).
+Licensed under the [MIT License](https://github.com/ambient-time/.github/blob/main/LICENSE).
